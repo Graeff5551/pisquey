@@ -17,6 +17,7 @@ import {
   ArrowRight
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { cn } from './lib/utils';
 
 // --- Constants & Types ---
@@ -549,6 +550,9 @@ export default function App() {
       >
         <MessageCircle size={32} />
       </motion.button>
+
+      {/* Vercel Speed Insights */}
+      <SpeedInsights />
     </div>
   );
 }
