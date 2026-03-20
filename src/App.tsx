@@ -175,7 +175,11 @@ export default function App() {
           <Logo className="cursor-pointer" onClick={() => scrollToSection('home')} />
           
             <nav className="hidden md:flex items-center gap-8">
-            <NavLink href="#home" onClick={(e) => { e.preventDefault(); scrollToSection('home'); }}>Início</NavLink>
+            <NavLink href="#home" onClick={(e) => { e.preventDefault(); scrollToSection('home'); }}>
+              <Button variant="outline" className="px-4 py-1 text-sm border-none hover:bg-transparent hover:text-primary">
+                Início
+              </Button>
+            </NavLink>
             <NavLink href="#about" onClick={(e) => { e.preventDefault(); scrollToSection('about'); }}>Sobre</NavLink>
             <NavLink href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }}>Serviços</NavLink>
             <NavLink href="#contact" onClick={(e) => { e.preventDefault(); scrollToSection('contact'); }}>Contato</NavLink>
