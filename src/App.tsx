@@ -176,9 +176,9 @@ export default function App() {
           
             <nav className="hidden md:flex items-center gap-8">
             <NavLink href="#home" onClick={(e) => { e.preventDefault(); scrollToSection('home'); }}>
-              <Button variant="outline" className="px-4 py-1 text-sm border-none hover:bg-transparent hover:text-primary">
+              <span className="px-4 py-1 text-sm border border-transparent rounded-full hover:text-primary transition-all duration-300">
                 Início
-              </Button>
+              </span>
             </NavLink>
             <NavLink href="#about" onClick={(e) => { e.preventDefault(); scrollToSection('about'); }}>Sobre</NavLink>
             <NavLink href="#services" onClick={(e) => { e.preventDefault(); scrollToSection('services'); }}>Serviços</NavLink>
